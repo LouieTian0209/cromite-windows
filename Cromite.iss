@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "Cromite"
-#define MyAppVersion "137.0.7151.56"
+#define MyAppVersion "141.0.7390.70"
 #define MyAppPublisher "The Cromite Authors"
 #define MyAppURL "https://github.com/uazo/cromite"
 #define MyAppExeName "chrome.exe"
@@ -36,7 +36,7 @@ DisableProgramGroupPage=yes
 ; Uncomment the following line to run in non administrative install mode (install for current user only.)
 ;PrivilegesRequired=lowest
 OutputDir={#SourcePath}
-OutputBaseFilename=cromite-{#MyAppVersion}
+OutputBaseFilename=Cromite-{#MyAppVersion}
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
